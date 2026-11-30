@@ -1,0 +1,40 @@
+{
+  "specVersion": "1.0",
+  "name": "GreenSTAR plugin",
+  "description": "Enables controlled pricing options for negotiated deals. Guide and control deferred payment plans, holdbacks, and other terms that affect cash flow and NPV GP—without changing deal TCV.",
+  "curators": [
+    "mayur.jain@ibm.com"
+  ],
+  "updated": "2026-11-27T06:46:30Z",
+  "records": [
+    {
+      "id": "greenstar-companion",
+      "type": "edgeapp",
+      "version": "0.2.0",
+      "sha256": "14ddfeecca01fac025464355628a067c26cd4abab947301f3fa1e3d2f07627d2",
+      "sizeBytes": 8536762,
+      "packageUrl": "https://jainmayur5ibm.github.io/test/pkgs/greenstar-companion-0.2.0.edgeappx",
+      "name": "GreenSTAR Companion",
+      "description": "Enables controlled pricing options for negotiated deals. Guide and control deferred payment plans, holdbacks, and other terms that affect cash flow and NPV GP—without changing deal TCV.",
+      "summary": "Standalone companion app for controlled pricing options and custom billing schedules.",
+      "minEdgeVersion": "1.0.5",
+      "platforms": [
+        "linux-arm64",
+        "linux-x64"
+      ],
+      "tags": [
+        "pricing",
+        "billing"
+      ],
+      "owners": [
+        "mayur.jain@ibm.com"
+      ]
+    }
+  ],
+  "signature": {
+    "alg": "ed25519",
+    "key_id": "ed25519:4fd75b7e91f92a73f7ae4b36faecbde9",
+    "pubkey": "8gerqt9urIhmKG5pCuiied2Ou4XUDVf2MsGUIRYGIgI=",
+    "sig": "L3F5vZP2UXUgY4WtWmdX70LAKPY0o5utsfh8xNnO3p0RWiOn3zhGW3z+qxPOcAV3Xm6fmterHHE1kBesRPgkBw=="
+  }
+}
